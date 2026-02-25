@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://dukestreetautorepair.com/sitemap.xml
